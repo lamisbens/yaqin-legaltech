@@ -1,0 +1,16 @@
+﻿{
+  "expo": {
+    "name": "yaqin-mobile",
+    "slug": "yaqin-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "usesCleartextTraffic": true,
+      "permissions": ["INTERNET", "ACCESS_NETWORK_STATE"]
+    },
+    "extra": {
+      "apiBase": "http://172.20.10.5:8000/api"
+    }
+  }
+}
