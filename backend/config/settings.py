@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-tf0@rpk7w18-)7kp85=$+r^(0!i$vd5n(p=bgp4!k*=u+5fy$9
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
@@ -131,6 +131,13 @@ MAILERS = {
     },
 }
 CORS_ALLOW_ALL_ORIGINS = True
+CORS_ALLOW_CREDENTIALS = True
+CSRF_TRUSTED_ORIGINS = [
+    "http://172.20.10.5:5173",
+    "http://172.20.10.5:5174",
+    "http://localhost:5173",
+    "http://localhost:5174",
+]
 
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
